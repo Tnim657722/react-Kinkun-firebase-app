@@ -7,9 +7,7 @@ export default function App() {
 
 
 
-
-
-      bello
+ ello x 2 and ab==bananananan
     </div>
   )
 }
