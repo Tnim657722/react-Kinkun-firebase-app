@@ -5,13 +5,15 @@ import { FaLine } from "react-icons/fa";
 import { FaSquareInstagram } from "react-icons/fa6";
 import { FaSquareTwitter } from "react-icons/fa6";
 import { FaGithubSquare } from "react-icons/fa";
+import Footer from "../components/Footer";
+
 
 export default function Home() {
   return (
     <div>
-      <div className="w-10/12 mx-auto border-gray-300 p-4 shadow-md my-10 rounded-lg">
+      <div className="w-10/12 mx-auto border-gray-300 p-4 shadow-md mt-20 rounded-lg">
         <h1 className="text-2xl font-bold text-center text-blue-700">
-          Kinkun APP (Supabase)
+          Kinkun APP (Firebase)
         </h1>
         <h1 className="text-2xl font-bold text-center text-blue-700">
           บันทึกการกิน
@@ -39,6 +41,7 @@ export default function Home() {
           <a href="#"><FaGithubSquare className="text-2xl text-gray-700" /></a>
         </div>
       </div>
+      <Footer/>
     </div>
   );
 }
